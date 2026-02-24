@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SD Restaurant | Dhule</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f9f9f9;
+    color:#333;
+}
+
+nav{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 50px;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+header{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#e63946;
+    color:white;
+    text-decoration:none;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+section{
+    padding:80px 50px;
+    text-align:center;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:30px;
+    color:#e63946;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    padding:0 15px 15px;
+    font-size:0.9rem;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, select, textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    background:#e63946;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>SD Restaurant</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#order">Order Food</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <div>
+        <h1>Welcome to SD Restaurant</h1>
+        <p>Best Taste in Dhule</p>
+        <a href="#booking" class="btn">Book a Table</a>
+    </div>
+</header>
+
+<section id="menu">
+    <h2 class="section-title">Our Special Menu</h2>
+    <div class="menu">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1604908176997-431c6b18c32f">
+            <h3>Paneer Butter Masala</h3>
+            <p>Delicious creamy paneer curry.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891963935-c0c1f4e62c43">
+            <h3>Chicken Biryani</h3>
+            <p>Spicy and flavorful biryani.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598514982846-3f1d7e6f4e32">
+            <h3>Veg Thali</h3>
+            <p>Complete Indian traditional meal.</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking">
+    <h2 class="section-title">Book a Table</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="date" required>
+        <input type="time" required>
+        <select required>
+            <option value="">Number of Guests</option>
+            <option>1-2</option>
+            <option>3-5</option>
+            <option>6-10</option>
+        </select>
+        <button type="submit">Confirm Booking</button>
+    </form>
+</section>
+
+<section id="order">
+    <h2 class="section-title">Order Food Online</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea placeholder="Enter Your Order Details" required></textarea>
+        <input type="text" placeholder="Delivery Address" required>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 SD Restaurant | Dhule</p>
+</footer>
+
+</body>
+</html>
